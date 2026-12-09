@@ -15,7 +15,7 @@ library_name: transformers
 
 # Qwen3.5-4B-INT8
 
-**Author:** Prashant Takale
+**Author:** K Sai Lokesh
 
 ## Model Description
 
@@ -97,7 +97,7 @@ If you use this model, please cite the original Qwen3.5 model:
 
 ## Author
 
-**Prashant Takale**
+**K Sai Lokesh**
 
 ---
 
